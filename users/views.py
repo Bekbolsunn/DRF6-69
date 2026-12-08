@@ -71,12 +71,13 @@ class RegistrationAPIView(CreateAPIView):
                 user=user,
                 code=code
             )
+            from users.tasks import send_otp_mail
+            send_otp_mail.delay(email, code, user.id)
 
         return Response(
             status=status.HTTP_201_CREATED,
             data={
-                'user_id': user.id,
-                'confirmation_code': code
+                'ваш код и id отправлены': "ожидайте",
             }
         )
 
