@@ -1,0 +1,10 @@
+.venv
+venv
+db.sqlite3
+celerybeat-schedule.db
+.env
+.git
+__pycache__
+dump.rdb
+static/
+media/

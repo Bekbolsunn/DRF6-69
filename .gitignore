@@ -18,3 +18,7 @@ venv/
 db.sqlite3
 .idea
 dump.rdb
+
+static
+media
+celerybeat-schedule
